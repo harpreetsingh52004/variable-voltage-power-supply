@@ -61,25 +61,4 @@ The supply takes a transformer-stepped AC input, full-wave rectifies it through 
 
 ---
 
-## Repo contents
-
-```
-.
-├── README.md
-├── schematic/            # PADS Logic schematic source + PDF export
-├── layout/               # PADS Layout source + Gerber output
-├── docs/
-│   ├── bom.md
-│   ├── codes-compliance.md
-│   ├── test-record.md
-│   └── safety-justification.md
-└── assets/
-    ├── pads-logic-schematic.png
-    ├── pads-layout.png
-    ├── etched-board.jpeg
-    └── populated-board.jpeg
-```
-
----
-
 📫 **Harpreet Singh** — [harpreetsingh.cloud](https://harpreetsingh.cloud) · [GitHub](https://github.com/harpreetsingh52004)
